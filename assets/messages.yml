@@ -107,7 +107,7 @@ variables:
         [Full Version History|https://minecraft.wiki/w/Dungeons_II:Version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
     - project: mdm
       value: |-
-        [Full Version History|https://minecraft.wiki/w/Dungeons_II:Version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
+        [Full Version History|https://minecraft.wiki/w/Dungeons:Version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
     - project: mcl
       value: |-
         [Full Version History|https://minecraft.wiki/w/Launcher_version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
@@ -116,7 +116,7 @@ variables:
         [Full Version History|https://minecraft.wiki/w/Bedrock_Edition_version_history] -- [Beta & Preview Version History|https://minecraft.wiki/w/Bedrock_Edition_version_history/Development_versions] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
     - project: realms
       value: |-
-        [Full Version History|https://minecraft.wiki/w/Minecraft_Dungeons] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
+        [Full Version History|https://minecraft.wiki/w/Realms#History] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
 
 messages:
   account-issue:
