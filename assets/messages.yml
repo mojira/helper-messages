@@ -516,7 +516,7 @@ messages:
         - mctest
         - realms
         - web
-        = mdm
+        - mdm
       name: Duplicate (invalid)
       shortcut: idup
       category: duplicate
