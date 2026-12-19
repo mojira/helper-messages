@@ -15,6 +15,7 @@ variables:
         - bds
         - mc
         - mcd2
+        - mdm
         - mcl
         - mcpe
         - realms
@@ -57,6 +58,11 @@ variables:
         *Quick Links*:
         📓 [Bug Tracker Guidelines|https://aka.ms/MCBugTrackerHelp] -- 💬 [Community Support|https://discord.com/invite/58Sxm23] -- 📧 [Mojang Support (Technical Issues)|https://aka.ms/Minecraft-Support] -- 📧 [Microsoft Support (Account Issues)|https://support.xbox.com/contact-us]
         📓 [Project Summary|https://report.bugs.mojang.com/servicedesk/customer/portal/10] -- ✍️ [Feedback and Suggestions|https://aka.ms/MinecraftFeedbackDiscord] -- 📖 [Web Services Wiki|https://minecraft.wiki/w/Minecraft.net]
+    - project: mdm
+      value: |-
+        *Quick Links*:
+        📓 [Bug Tracker Guidelines|https://aka.ms/MCBugTrackerHelp] -- 💬 [Community Support|https://discord.com/invite/58Sxm23] -- 📧 [Mojang Support (Technical Issues)|https://aka.ms/Minecraft-Support] -- 📧 [Microsoft Support (Account Issues)|https://support.xbox.com/contact-us]
+        📓 [Project Summary|https://report.bugs.mojang.com/servicedesk/customer/portal/3084] -- ✍️ [Feedback and Suggestions|https://aka.ms/MinecraftFeedbackDiscord] -- 📖 [Web Services Wiki|https://minecraft.wiki/w/Minecraft.net]
 
   project_id:
     - project: mc
@@ -73,6 +79,8 @@ variables:
       value: REALMS
     - project: web
       value: WEB
+    - project: mdm
+      value: MDM
 
   awaiting_response:
     - project:
@@ -83,6 +91,7 @@ variables:
         - mcd2
         - realms
         - web
+        - mdm
       value: |-
         ~This issue is being temporarily resolved as {color:#d04437}*Awaiting Response*{color}. Once the requested information has been delivered, the report will be reopened automatically.~
 
@@ -96,6 +105,9 @@ variables:
     - project: mcd2
       value: |-
         [Full Version History|https://minecraft.wiki/w/Dungeons_II:Version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
+    - project: mdm
+      value: |-
+        [Full Version History|https://minecraft.wiki/w/Dungeons_II:Version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
     - project: mcl
       value: |-
         [Full Version History|https://minecraft.wiki/w/Launcher_version_history] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
@@ -104,7 +116,7 @@ variables:
         [Full Version History|https://minecraft.wiki/w/Bedrock_Edition_version_history] -- [Beta & Preview Version History|https://minecraft.wiki/w/Bedrock_Edition_version_history/Development_versions] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
     - project: realms
       value: |-
-        [Full Version History|https://minecraft.wiki/w/Realms#History] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
+        [Full Version History|https://minecraft.wiki/w/Minecraft_Dungeons] -- [The official Minecraft feedback site|https://feedback.minecraft.net]
 
 messages:
   account-issue:
@@ -116,6 +128,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Account/billing issue
       shortcut: acc
       category: invalid
@@ -254,6 +267,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Attach video (Mobile)
       shortcut: mvid
       category: ar
@@ -315,6 +329,7 @@ messages:
       - mcpe
       - realms
       - web
+      - mdm
       name: Awaiting Response (generic)
       shortcut: ar
       category: ar
@@ -365,6 +380,7 @@ messages:
       - mcpe
       - realms
       - web
+      - mdm
       name: Cannot Reproduce
       shortcut: cr
       category: misc
@@ -450,6 +466,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate
       shortcut: dup
       category: duplicate
@@ -474,6 +491,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate (fixed)
       shortcut: fdup
       category: duplicate
@@ -498,6 +516,7 @@ messages:
         - mctest
         - realms
         - web
+        = mdm
       name: Duplicate (invalid)
       shortcut: idup
       category: duplicate
@@ -599,6 +618,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate (private)
       shortcut: pdup
       category: duplicate
@@ -621,6 +641,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate (tech support)
       shortcut: tdup
       category: duplicate
@@ -646,6 +667,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate (wai)
       shortcut: wdup
       category: duplicate
@@ -670,6 +692,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate (won't fix)
       shortcut: wfdup
       category: duplicate
@@ -694,6 +717,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Duplicate (forward)
       shortcut: fodup
       category: duplicate
@@ -749,6 +773,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Feature request
       shortcut: feat
       category: invalid
@@ -771,6 +796,7 @@ messages:
         - realms
         - mctest
         - web
+        - mdm
       name: Attach new attachment
       shortcut: attachnew
       category: misc
@@ -806,6 +832,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: I am a Bot
       hidden: true
       shortcut: bot
@@ -825,6 +852,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: I am a Bot duplicate message
       hidden: true
       shortcut: bot-dup
@@ -858,6 +886,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Incomplete
       shortcut: inc
       category: misc
@@ -1012,6 +1041,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Multiple issues in one report
       shortcut: mult
       category: invalid
@@ -1034,6 +1064,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Not reopen AR ticket
       hidden: true
       shortcut: hard-ar
@@ -1067,6 +1098,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Panel - Environment Desc.
       shortcut: env
       category: notice
@@ -1096,6 +1128,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Panel - Sensitive information
       shortcut: mkpriv
       category: notice
@@ -1113,6 +1146,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Panel - Sensitive Information in the Comment
       shortcut: mkprivcomm
       category: notice
@@ -1130,6 +1164,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Panel - Note
       shortcut: note
       category: notice
@@ -1151,6 +1186,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Panel - Private issue
       shortcut: priv
       category: notice
@@ -1167,6 +1203,7 @@ messages:
         - mcl
         - mcpe
         - realms
+        - mdm
       name: Panel - Added affected version to resolved ticket
       shortcut: remver
       category: notice
@@ -1187,6 +1224,7 @@ messages:
         - mctest
         - realms
         - web
+        - mdm
       name: Panel - Workaround
       shortcut: workaround
       category: notice
@@ -1246,6 +1284,7 @@ messages:
         - mcpe
         - mctest
         - realms
+        - mdm
       name: Provide affected versions
       shortcut: fut
       category: ar
@@ -1297,6 +1336,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Provide steps to reproduce
       shortcut: repro
       category: ar
@@ -1333,6 +1373,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Quick links
       shortcut: qul
       category: misc
@@ -1347,6 +1388,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Report not in English
       shortcut: lang
       category: invalid
@@ -1371,6 +1413,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Report not in English (Bot)
       hidden: true
       shortcut: lang-bot
@@ -1399,6 +1442,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Technical support issue
       shortcut: tech
       category: invalid
@@ -1419,6 +1463,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Temporary service outage
       shortcut: outage
       category: invalid
@@ -1472,6 +1517,7 @@ messages:
         - mcl
         - mcpe
         - realms
+        - mdm
       name: Works As Intended
       shortcut: wai
       category: misc
@@ -1510,6 +1556,7 @@ messages:
         - mcl
         - mcpe
         - realms
+        - mdm
       name: Works As Intended (internal)
       shortcut: wai-int
       category: misc
@@ -1541,6 +1588,7 @@ messages:
         - mcd2
         - mcpe
         - realms
+        - mdm
       name: Won't Fix
       shortcut: wf
       category: misc
@@ -1575,6 +1623,7 @@ messages:
         - mcpe
         - realms
         - web
+        - mdm
       name: Wrong project (Moved)
       shortcut: mov
       category: notice
@@ -1587,10 +1636,10 @@ messages:
         -- [Minecraft: Java Edition|https://bugs.mojang.com/browse/MC] --- Windows, macOS, and Linux
         -- [Minecraft: Bedrock Edition|https://bugs.mojang.com/browse/MCPE] --- Android, iOS, Windows 10/11, ChromeOS, Xbox, Nintendo Switch, PlayStation, and Amazon Fire
         -- [Minecraft Dungeons II|https://bugs.mojang.com/browse/MCD2] --- Windows, Xbox, Nintendo Switch, and PlayStation
+        -- [Minecraft Dungeons Mobile|https://bugs.mojang.com/browse/MDM] --- iOS
         -- [Minecraft Realms|https://bugs.mojang.com/browse/REALMS] --- Bugs which only occur on Realms but not in singleplayer or on third-party servers
         -- [Minecraft Launcher|https://bugs.mojang.com/browse/MCL] --- Bugs about the Minecraft Launcher specifically
         -- [Bedrock Dedicated Server|https://bugs.mojang.com/browse/BDS] --- Bugs about the Bedrock Dedicated Server software
         -- [Mojang Web Services|https://bugs.mojang.com/browse/WEB] --- Bugs about the various web services, including bugs.mojang.com, minecraft.net, and APIs
-
         %quick_links%
       fillname: []
