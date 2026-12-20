@@ -5,7 +5,7 @@ window.$ = window.jQuery = require('jquery');
 window.Popper = require('@popperjs/core');
 
 // Available projects
-const projects = ["mc", "mcpe", "mcl", "bds", "realms", "web"];
+const projects = ["mc", "mcpe", "mcl", "bds", "realms", "web", "mcd2", "mdm"];
 for (const project of projects) {
   $("#projectDropdownMenu").append($(`<li><a class="dropdown-item ${project}-dropdown" href="#${project.toUpperCase()}">${project.toUpperCase()}</a></li>`));
 }
